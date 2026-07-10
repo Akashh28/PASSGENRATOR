@@ -1,20 +1,41 @@
-MIT License
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{subcaption}
 
-Copyright (c) 2026 Akash
+\begin{document}
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+\section*{VTU Logo}
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This is VTU-Logo drawn using Paint for Latex Lab Test with my
+USN: 4GW23CSXXX.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE
+\begin{center}
+\includegraphics[width=0.3\textwidth]{vtu.png}
+\end{center}
+
+These are four images drawn using Paint with my
+USN: 4GW23CSXXX.
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.22\textwidth}
+\includegraphics[width=\linewidth]{A.png}
+\caption{A}
+\end{subfigure}
+\begin{subfigure}{0.22\textwidth}
+\includegraphics[width=\linewidth]{B.png}
+\caption{B}
+\end{subfigure}
+\begin{subfigure}{0.22\textwidth}
+\includegraphics[width=\linewidth]{C.png}
+\caption{C}
+\end{subfigure}
+\begin{subfigure}{0.22\textwidth}
+\includegraphics[width=\linewidth]{D.png}
+\caption{D}
+\end{subfigure}
+
+\caption{Four images in series format}
+\end{figure}
+
+\end{document}
